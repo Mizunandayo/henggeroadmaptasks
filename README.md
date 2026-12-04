@@ -21,7 +21,7 @@ This repo holds the work I do every day. The plan itself lives on the roadmap si
 | **Weeks done**                | 0 / 24               |
 | **Self-test concepts ticked** | 0 / 351              |
 | **DSA daily streak**          | 0 days               |
-| **Last updated**              | 2026-11-30           |
+| **Last updated**              | 2026-12-04           |
 
 **Status values:** Done · In progress · Not started
 
@@ -73,22 +73,34 @@ This repo holds the work I do every day. The plan itself lives on the roadmap si
 
 **Setup:** Python 3.12+ on Windows (added to PATH), VS Code with the Python extension, checked with `python --version`.
 
-**Progress:** Day 1 / 10 · Concepts 0 / 35
+**Progress:** Day 1 / 10 · Day 1 topics 3 / 8 · Concepts 0 / 35
 
 ### Daily log
 
-| Day | Date       | What I covered | File                            |    Done     |
-| :-: | ---------- | -------------- | ------------------------------- | :---------: |
-|  1  | 2026-11-30 |                | [day1.py](week1_python/day1.py) | In progress |
-|  2  |            |                |                                 | Not started |
-|  3  |            |                |                                 | Not started |
-|  4  |            |                |                                 | Not started |
-|  5  |            |                |                                 | Not started |
-|  6  |            |                |                                 | Not started |
-|  7  |            |                |                                 | Not started |
-|  8  |            |                |                                 | Not started |
-|  9  |            |                |                                 | Not started |
-| 10  |            | Week project   |                                 | Not started |
+| Day | Date       | What I covered                              | File                        |    Done     |
+| :-: | ---------- | ------------------------------------------- | --------------------------- | :---------: |
+|  1  | 2026-11-30 | Data types (single, collections), operators | [day1/](week1_python/day1/) | In progress |
+|  2  |            |                                             |                             | Not started |
+|  3  |            |                                             |                             | Not started |
+|  4  |            |                                             |                             | Not started |
+|  5  |            |                                             |                             | Not started |
+|  6  |            |                                             |                             | Not started |
+|  7  |            |                                             |                             | Not started |
+|  8  |            |                                             |                             | Not started |
+|  9  |            |                                             |                             | Not started |
+| 10  |            | Week project                                |                             | Not started |
+
+### Day 1: Learn First (3 / 8 topics)
+
+- [x] 01 · Data types: single values
+- [x] 02 · Data types: collections
+- [x] 03 · Operators
+- [ ] 04 · Converting between types (up next)
+- [ ] 05 · Strings
+- [ ] 06 · String methods
+- [ ] 07 · `print()` and `input()`
+- [ ] 08 · Reading errors
+- [ ] Day quiz (30 questions)
 
 ### Week 1 outcomes (what I should be able to do by the end)
 
@@ -154,7 +166,7 @@ From the roadmap's [Interview page](https://henggeroadmap.vercel.app/interview/)
 henggeroadmaptasks/
 ├── README.md          ← this status tracker
 ├── week1_python/      ← Week 1: Python & OOP
-│   └── day1.py
+│   └── day1/          ← one folder per day
 └── ...                ← one folder per week: week2_dsa/, week3_linux/, ...
 ```
 

@@ -32,3 +32,50 @@ print("\n")
 
 
 print("Dict - Values looked up by a key")
+ages = {"ana": 20, "ben": 22}
+print(ages["ana"])
+ages["cy"] = 19
+print(ages.get("zoe", 0))
+print("ben" in ages)
+print(list(ages.keys()))
+print(list(ages.values()))
+print("\n")
+
+
+print("Set - Unique items, no order")
+tags = {"python", "aws", "python", "lambda", "ayanami", "asuka"}
+print(len(tags))
+print("aws" in tags)
+print("aws" not in tags)
+print(sorted(set([3, 1, 3 , 2, 1, 7, 5, 7, 8, 10])))
+print({1, 2, 3, 4} & {2, 3, 4})
+print({1, 2} | {2, 3})
+print("\n")
+
+
+print("Frozenset - A set that cannot change")
+ALLOWED = frozenset({"GET", "POST"})
+print("GET" in ALLOWED)
+#ALLOWED.add("PUT")
+print({frozenset({1, 2}): "pair"}[frozenset({2, 1})])
+print("\n")
+
+
+print("Bytes - Raw binary data")
+data = "héllo".encode("utf-8")
+print(data)
+print(len("héllo"), len(data))
+print(data.decode("utf-8"))
+print(b"hi"[0])
+print(int("01101001", 2))
+hello = "héllo".encode("utf-8")
+print(hello)
+print("\n")
+
+
+print("Bytearray - Bytes you can change")
+buf = bytearray(b"cat")
+buf[0] = ord("b")
+print(buf)      
+buf.extend(b"s")
+print(bytes(buf))

@@ -1,1 +1,1 @@
-scores.remove("Jason")
+1

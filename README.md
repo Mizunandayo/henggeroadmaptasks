@@ -21,7 +21,7 @@ This repo holds the work I do every day. The plan itself lives on the roadmap si
 | **Weeks done**                | 0 / 24               |
 | **Self-test concepts ticked** | 0 / 351              |
 | **DSA daily streak**          | 0 days               |
-| **Last updated**              | 2026-12-04           |
+| **Last updated**              | 2026-12-06           |
 
 **Status values:** Done · In progress · Not started
 

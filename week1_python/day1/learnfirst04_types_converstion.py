@@ -59,8 +59,8 @@ print("\n")
 
 
 print("The input() trap")
-age = int(input("How old are you? "))
-print(age + 1)
+#age = int(input("How old are you? "))
+#print(age + 1)
 print("\n")
 
 
@@ -68,3 +68,4 @@ print("Converting safely")
 print("42".isdigit(), "-5".isdigit(), "3.5".isdigit())
 print(int("3") + 4)
 print("3" + str(4))
+
